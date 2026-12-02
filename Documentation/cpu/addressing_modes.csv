@@ -1,0 +1,13 @@
+addressing_mode_full_name,olc6502_h_address_function_name
+Implied,IMP
+Immediate,IMM
+Zero Page,ZP0
+Zero Page X,ZPX
+Zero Page Y,ZPY
+Relative,REL
+Absolute,ABS
+Absolute X,ABX
+Absolute Y,ABY
+Indirect,IND
+Indirect Indexed X,IZX
+Indirect Indexed Y,IZY
